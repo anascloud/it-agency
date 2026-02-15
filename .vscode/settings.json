@@ -1,0 +1,8 @@
+{
+    "cSpell.words": [
+        "addiits",
+        "Mahmud"
+    ],
+    "appService.defaultWebAppToDeploy": "/subscriptions/8b1b0b35-46a4-44d5-84b0-f29b9c2d1b76/resourceGroups/addiits-sql-server_group/providers/Microsoft.Web/sites/addiitstechnology",
+    "appService.deploySubpath": "."
+}
